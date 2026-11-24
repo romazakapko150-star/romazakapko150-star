@@ -1,16 +1,17 @@
 # Hi, I'm Roman Zakapko 👋
 
-**AI Automation Engineer** · Python · LLM agents · process automation
-Wrocław, Poland · originally from Ukraine · remote-first
+**AI Automation Builder** · AI-assisted development (Claude Code) · LLM agents · process automation
+Wrocław, Poland · originally from Ukraine · remote or hybrid (Wrocław)
 
 I come to automation from operations, not from a classroom. For **3 years** I have worked as an
-administrator in a high-volume parcel sort center, and on my own initiative I built the automation
-tool that now runs on real shifts there. Since August 2026 I design and ship Python backends,
-Telegram bots and LLM-powered tools.
+administrator in a high-volume parcel sort center, and on my own initiative I designed the error-check
+tool that now runs on real shifts there. Since August 2026 I build Python backends, Telegram bots and
+LLM-powered tools by directing AI coding agents.
 
-**How I work:** the code in these projects was written together with AI coding agents (Claude Code).
-I own the architecture, the business rules and the guardrails, I review and test every change, and I
-can walk through any decision in these repositories in an interview or a live demo.
+**How I work:** I don't write code by hand. I define the problem, the business rules and the
+architecture, split the work between AI coding agents (Claude Code), and accept nothing without
+automated tests, an independent review agent and a live run. I can walk through every decision in
+these repositories in an interview or a live demo.
 
 ---
 
@@ -43,13 +44,13 @@ The code and everything about my employer stay private; this is the anonymised s
 
 ## Skills
 
-- **AI / LLM:** local LLMs (Ollama, Qwen), OpenAI-compatible APIs, OpenAI Images, structured output
-  validated with Pydantic, LLM guardrails & human-in-the-loop, orchestration of AI coding agents,
-  faster-whisper, TTS
-- **Backend:** Python 3.13, FastAPI, Pydantic 2, async SQLAlchemy 2, REST APIs, webhooks, OAuth 2, httpx
-- **Data & infra:** PostgreSQL, Redis, SQLite, Alembic, Docker Compose, scheduled jobs, data analysis
-- **Automation:** Telegram Bot API (aiogram 3), browser userscripts, PowerShell
-- **Quality:** pytest, pytest-asyncio, Ruff, Mypy
-- **Now learning:** RAG (Qdrant + local LLM + FastAPI), n8n
+- **AI-assisted development:** Claude Code (parallel sessions, subagents, skills, hooks, scheduled tasks),
+  specs and acceptance criteria for AI agents, verification through tests, review agents and live runs
+- **AI / LLM:** local LLMs (Ollama, Qwen), Claude and OpenAI-compatible APIs, embeddings and retrieval with
+  sources, structured output with validation, LLM guardrails & human-in-the-loop, faster-whisper, TTS
+- **Systems I build and run (code written by AI agents):** Python 3.13, FastAPI, PostgreSQL, Redis, SQLite,
+  Docker Compose, Telegram Bot API (aiogram 3), REST APIs, webhooks, OAuth 2, pytest, Git, PowerShell
+- **Operations & data:** sort-center processes, shift KPIs, operational data analysis, threshold design
+- **Now learning:** n8n
 
 **Languages:** Ukrainian (native) · Russian (fluent) · English (B1) · Polish (A2)
