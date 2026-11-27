@@ -1,12 +1,15 @@
 # Hi, I'm Roman Zakapko 👋
 
 **AI Automation Builder** · AI-assisted development (Claude Code) · LLM agents · process automation
-Wrocław, Poland · originally from Ukraine · remote or hybrid (Wrocław)
+Wrocław, Poland · 25 years old · originally from Ukraine · remote or hybrid (Wrocław)
 
 I come to automation from operations, not from a classroom. For **3 years** I have worked as an
 administrator in a high-volume parcel sort center, and on my own initiative I designed the error-check
 tool that now runs on real shifts there. Since August 2026 I build Python backends, Telegram bots and
 LLM-powered tools by directing AI coding agents.
+
+I am hard-working and reliable: I learn fast, understand new processes quickly and see every task
+through to a working result.
 
 **How I work:** I don't write code by hand. I define the problem, the business rules and the
 architecture, split the work between AI coding agents (Claude Code), and accept nothing without
@@ -24,7 +27,6 @@ these repositories in an interview or a live demo.
 | Sort-center automation tool *(private, case study below)* | Browser userscript that checks outbound routes and flags mis-closed containers before trucks leave | JavaScript (userscript), data analysis | used on real shifts |
 | MAXIMUM AI HUB *(private)* | Personal knowledge base + dashboard, scheduled local-LLM reports, orchestration of several parallel Claude Code sessions | Python, PowerShell, Ollama (Qwen) | in daily use |
 | Telegram Bot Creator, flea-market bot *(private)* | Bot-ordering configurator; moderated Telegram marketplace | aiogram 3, SQLite | prototypes |
-| CS Video Factory *(private, WIP)* | Pipeline that auto-edits Shorts from game clips: scene detection, subtitles, TTS | ffmpeg, OpenCV, faster-whisper, TTS | WIP, nothing published yet |
 
 ### Case study — automation tool for a parcel sort center
 
@@ -51,6 +53,9 @@ The code and everything about my employer stay private; this is the anonymised s
 - **Systems I build and run (code written by AI agents):** Python 3.13, FastAPI, PostgreSQL, Redis, SQLite,
   Docker Compose, Telegram Bot API (aiogram 3), REST APIs, webhooks, OAuth 2, pytest, Git, PowerShell
 - **Operations & data:** sort-center processes, shift KPIs, operational data analysis, threshold design
+- **Delivery skills (demo projects):** Excel / Google Sheets automation, KSeF XML to Excel, supplier CSV to
+  Allegro / BaseLinker import, PDF catalogues, Amazon KDP books, 3D models and renders (Blender), HTML/CSS
+- **Strengths:** fast learner, responsible, attention to detail, own initiative
 - **Now learning:** n8n
 
 **Languages:** Ukrainian (native) · Russian (fluent) · English (B1) · Polish (A2)
